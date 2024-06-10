@@ -12,7 +12,7 @@
 - [Diagrama de Classes](Diagrama-de-Classes)
 - [Diagrama Entidade e Relacionamento](Diagrama-Entidade-e-Relacionamento)
 - [Diagrama de Domínio](Diagrama-de-Domínio)
-- [UC04 - Autenticação](UC04-Autenticacao)
+- [Modelo Entidade e Relacionamento](Modelo-Entidade-e-Relacionamento)
 - [UC05 - Emitir Relatórios](UC05-Emitir-Relatorios)
 
 
