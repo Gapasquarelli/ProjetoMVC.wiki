@@ -7,16 +7,16 @@
 - [Descrição](descrição)
 
 
-## Casos de Uso
+## Diagramas
 
 - [Diagrama de Classes](Diagrama-de-Classes)
 - [Diagrama Entidade e Relacionamento](Diagrama-Entidade-e-Relacionamento)
-- [UC03 - Efetuar Venda](UC03-Efetuar-Venda)
+- [Diagrama de Domínio](Diagrama-de-Domínio)
 - [UC04 - Autenticação](UC04-Autenticacao)
 - [UC05 - Emitir Relatórios](UC05-Emitir-Relatorios)
 
 
-## Diagramas
+## Casos de Uso
 
 - [UC01 - Cadastrar Cliente](UC01-Cadastrar-Cliente)
 - [UC02 - Cadastrar Produto](UC02-Cadastrar-Produto)
