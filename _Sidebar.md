@@ -1,11 +1,21 @@
 # Página Principal da Wiki
 
 ## Home
+
 - [Home](Home)
 - [Integrantes](integrantes)
 
 
 ## Casos de Uso
+
+- [UC01 - Cadastrar Cliente](UC01-Cadastrar-Cliente)
+- [UC02 - Cadastrar Produto](UC02-Cadastrar-Produto)
+- [UC03 - Efetuar Venda](UC03-Efetuar-Venda)
+- [UC04 - Autenticação](UC04-Autenticacao)
+- [UC05 - Emitir Relatórios](UC05-Emitir-Relatorios)
+
+
+## Diagramas
 
 - [UC01 - Cadastrar Cliente](UC01-Cadastrar-Cliente)
 - [UC02 - Cadastrar Produto](UC02-Cadastrar-Produto)
