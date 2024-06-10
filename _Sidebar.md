@@ -1,4 +1,4 @@
-# Página Principal da Wiki
+# Páginas
 
 ## Home
 
