@@ -1,7 +1,7 @@
 # Página Principal da Wiki
 
 #Home
-- [Home]
+- [Home](Home)
 
 
 ## Casos de Uso
