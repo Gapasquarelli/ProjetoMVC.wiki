@@ -4,11 +4,12 @@
 
 - [Home](Home)
 - [Integrantes](integrantes)
+- [Descrição](descrição)
 
 
 ## Casos de Uso
 
-- [UC01 - Cadastrar Cliente](UC01-Cadastrar-Cliente)
+- [Diagrama de Classes](Diagrama de Classes)
 - [UC02 - Cadastrar Produto](UC02-Cadastrar-Produto)
 - [UC03 - Efetuar Venda](UC03-Efetuar-Venda)
 - [UC04 - Autenticação](UC04-Autenticacao)
