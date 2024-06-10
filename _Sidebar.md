@@ -1,7 +1,8 @@
 # Página Principal da Wiki
 
-#Home
+## Home
 - [Home](Home)
+- [Integrantes](integrantes)
 
 
 ## Casos de Uso
