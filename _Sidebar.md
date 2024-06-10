@@ -10,7 +10,7 @@
 ## Casos de Uso
 
 - [Diagrama de Classes](Diagrama-de-Classes)
-- [UC02 - Cadastrar Produto](UC02-Cadastrar-Produto)
+- [Diagrama Entidade e Relacionamento](Diagrama-Entidade-e-Relacionamento)
 - [UC03 - Efetuar Venda](UC03-Efetuar-Venda)
 - [UC04 - Autenticação](UC04-Autenticacao)
 - [UC05 - Emitir Relatórios](UC05-Emitir-Relatorios)
